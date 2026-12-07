@@ -1,0 +1,38 @@
+{
+  "name": "swiss-vat",
+  "version": "1.0.0",
+  "description": "Swiss VAT calculator (8.1 %, 2.6 %, 3.8 %) with 5 centime rounding. Exact to the centime, no dependencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "swiss",
+    "switzerland",
+    "vat",
+    "tva",
+    "mwst",
+    "iva",
+    "chf",
+    "rappen",
+    "rounding",
+    "invoice"
+  ],
+  "homepage": "https://art-construction.ch/outils/",
+  "license": "MIT",
+  "author": "Art Construction (https://art-construction.ch/)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boop-jeef/swiss-vat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boop-jeef/swiss-vat/issues"
+  }
+}
