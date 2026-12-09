@@ -6,10 +6,8 @@ Published by [Art Construction](https://art-construction.ch/), a Swiss software 
 
 ## Install
 
-From GitHub:
-
 ```
-npm install github:boop-jeef/swiss-vat
+npm install swiss-vat
 ```
 
 ## Use
